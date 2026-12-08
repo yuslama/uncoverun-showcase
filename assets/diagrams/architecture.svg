@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" role="img" aria-labelledby="title desc">
+<title id="title">uncoverun | Local-first race tracking</title><desc id="desc">The bundled race catalog and SwiftData tracked records join in local domain view models. UserNotifications, calendar, map/location and weather services integrate through native adapters.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#536577"/></marker></defs>
+<rect width="1100" height="760" rx="18" fill="#F8FAFC"/>
+<rect x="30" y="31" width="8" height="48" rx="4" fill="#55763A"/>
+<text x="52" y="54" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#172B3A">uncoverun | Local-first race tracking</text>
+<text x="53" y="79" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569">Read-only race data is separate from mutable personal state and native services.</text>
+<rect x="30" y="104" width="748" height="575" rx="14" fill="#FFFFFF" stroke="#B4C2CF" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="44" y="127" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.1" fill="#526477">IPHONE · LOCAL APPLICATION</text>
+<rect x="798" y="104" width="272" height="575" rx="14" fill="#FFFFFF" stroke="#B4C2CF" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="812" y="127" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.1" fill="#526477">APPLE SYSTEM SERVICES</text>
+<path d="M222 228 L222 272" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="222,272 226.5,262.0 217.5,262.0" fill="#536577"/>
+<path d="M588 228 L588 272" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="588,272 592.5,262.0 583.5,262.0" fill="#536577"/>
+<polygon points="588,228 583.5,238.0 592.5,238.0" fill="#536577"/>
+<path d="M222 367 L222 415" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="222,415 226.5,405.0 217.5,405.0" fill="#536577"/>
+<polygon points="222,367 217.5,377.0 226.5,377.0" fill="#536577"/>
+<path d="M588 367 L588 415" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="588,415 592.5,405.0 583.5,405.0" fill="#536577"/>
+<path d="M222 506 L222 552" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="222,552 226.5,542.0 217.5,542.0" fill="#536577"/>
+<path d="M753 460 L823 460" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="823,460 813.0,455.5 813.0,464.5" fill="#536577"/>
+<path d="M934 506 L934 530 L763 530 L763 598 L753 598" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="753,598 763.0,602.5 763.0,593.5" fill="#536577"/>
+<rect x="818.65" y="507" width="32.7" height="19" rx="4" fill="#F8FAFC"/>
+<text x="835" y="521" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#475569">tap</text>
+<path d="M423 598 L405 598 L405 460 L388 460" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="388,460 398.0,464.5 398.0,455.5" fill="#536577"/>
+<rect x="374.85" y="524" width="60.300000000000004" height="19" rx="4" fill="#F8FAFC"/>
+<text x="405" y="538" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#475569">race ID</text>
+<path d="M388 630 L398 630 L398 660 L790 660 L790 185 L823 185" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="823,185 813.0,180.5 813.0,189.5" fill="#536577"/>
+<polygon points="388,630 398.0,634.5 398.0,625.5" fill="#536577"/>
+<path d="M790 320 L823 320" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="823,320 813.0,315.5 813.0,324.5" fill="#536577"/>
+<polygon points="790,320 800.0,324.5 800.0,315.5" fill="#536577"/>
+<path d="M790 598 L823 598" stroke="#536577" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="823,598 813.0,593.5 813.0,602.5" fill="#536577"/>
+<polygon points="790,598 800.0,602.5 800.0,593.5" fill="#536577"/>
+<rect x="55" y="143" width="333" height="85" rx="11" fill="#FFFFFF" stroke="#C6D2DE" stroke-width="1.7"/>
+<text x="221.5" y="169" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">Bundled catalog JSON</text>
+<text x="221.5" y="191" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Read-only race records</text>
+<text x="221.5" y="208" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Stable race IDs</text>
+<rect x="423" y="143" width="330" height="85" rx="11" fill="#E8F2DF" stroke="#55763A" stroke-width="1.7"/>
+<text x="588.0" y="169" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">SwiftData user state</text>
+<text x="588.0" y="191" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Tracked ID · lifecycle</text>
+<text x="588.0" y="208" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Optional finish time</text>
+<rect x="55" y="272" width="698" height="95" rx="11" fill="#E8F2DF" stroke="#55763A" stroke-width="1.7"/>
+<text x="404.0" y="298" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">Domain / view models</text>
+<text x="404.0" y="320" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Join by ID · search / filters · sorted lifecycle buckets</text>
+<text x="404.0" y="337" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Countdowns derived from published dates and injected time</text>
+<rect x="55" y="415" width="333" height="91" rx="11" fill="#FFFFFF" stroke="#C6D2DE" stroke-width="1.7"/>
+<text x="221.5" y="441" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">SwiftUI tabs / details</text>
+<text x="221.5" y="463" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Uncover · My Races · Search</text>
+<text x="221.5" y="480" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Race detail and tracking actions</text>
+<rect x="423" y="415" width="330" height="91" rx="11" fill="#FFFFFF" stroke="#C6D2DE" stroke-width="1.7"/>
+<text x="588.0" y="441" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">Pure reminder planner</text>
+<text x="588.0" y="463" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">State + date + current time</text>
+<text x="588.0" y="480" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Future open / closing / race events</text>
+<rect x="55" y="552" width="333" height="92" rx="11" fill="#FFFFFF" stroke="#C6D2DE" stroke-width="1.7"/>
+<text x="221.5" y="578" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">Native context adapters</text>
+<text x="221.5" y="600" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Calendar editor · venue handoff</text>
+<text x="221.5" y="617" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">City filter · forecast-window guard</text>
+<rect x="423" y="552" width="330" height="92" rx="11" fill="#FFFFFF" stroke="#C6D2DE" stroke-width="1.7"/>
+<text x="588.0" y="578" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">Notification router</text>
+<text x="588.0" y="600" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Race-ID deep link</text>
+<text x="588.0" y="617" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Open race detail on tap</text>
+<rect x="823" y="143" width="222" height="85" rx="11" fill="#EEF2F7" stroke="#C6D2DE" stroke-width="1.7"/>
+<text x="934.0" y="169" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">EventKit</text>
+<text x="934.0" y="191" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">User-confirmed calendar save</text>
+<rect x="823" y="272" width="222" height="95" rx="11" fill="#EEF2F7" stroke="#C6D2DE" stroke-width="1.7"/>
+<text x="934.0" y="298" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">Map &amp; location</text>
+<text x="934.0" y="320" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">MapKit / Maps</text>
+<text x="934.0" y="337" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">CoreLocation city match</text>
+<rect x="823" y="415" width="222" height="91" rx="11" fill="#EEF2F7" stroke="#C6D2DE" stroke-width="1.7"/>
+<text x="934.0" y="441" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">UserNotifications</text>
+<text x="934.0" y="463" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Local schedules</text>
+<text x="934.0" y="480" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Authorization required</text>
+<rect x="823" y="552" width="222" height="92" rx="11" fill="#EEF2F7" stroke="#C6D2DE" stroke-width="1.7"/>
+<text x="934.0" y="578" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#172B3A">WeatherKit</text>
+<text x="934.0" y="600" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Conditional forecast</text>
+<text x="934.0" y="617" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#425568">Requires supported context</text>
+<line x1="32" y1="704" x2="1068" y2="704" stroke="#CBD5E1"/>
+<text x="32" y="728" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">No bespoke backend or live slot feed  ·  “Completed” is date-derived display state, not confirmed participation.</text>
+</svg>
